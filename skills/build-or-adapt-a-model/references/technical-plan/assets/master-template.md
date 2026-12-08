@@ -771,21 +771,7 @@ Identifiability: {{Structural and practical method}}
 Sensitivity analysis: {{Method and ranges}}
 Native-runtime parity: {{Method and tolerance}}
 15C. Generative Technical Module
-KEEP THIS MODULE IF a component proposes new sequences, structures, molecules, constructs, protocols, or designs.
-
-Generator and version: {{Artifact}}
-Conditioning representation: {{Implementation}}
-Sampling procedure: {{Seeds, temperatures, schedules, or search}}
-Hard-constraint engine: {{Implementation and order}}
-Soft scoring and ranking: {{Implementation}}
-Invalid-output handling: {{Status and denominator}}
-Novelty databases and versions: {{Manifest}}
-Diversity and clustering: {{Method}}
-Memorization checks: {{Method and limitation}}
-Candidate registry: {{Schema and immutable identity}}
-Computational funnel: {{Stage counts}}
-Experimental selection lock: {{Artifact}}
-GPU and scheduler: {{External or managed stack}}
+Not supported. This skill does not cover components that design new biological sequences, structures, molecules, or constructs.
 15D. Optimization Technical Module
 KEEP THIS MODULE IF a component recommends settings, formulations, schedules, or interventions under objectives and constraints.
 

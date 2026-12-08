@@ -48,9 +48,6 @@ Features, target transformation, architecture, loss, grouped partitions, leakage
 Mechanistic
 Represent and numerically solve a specified biological mechanism
 Equations, reactions, states, parameters, initial conditions, units, solvers, conservation, identifiability, and sensitivity
-Generative
-Produce valid and diverse candidates under design constraints
-Conditioning, sampling, hard filters, scoring, novelty, diversity, invalid-output handling, candidate registry, and experimental funnel
 Optimization
 Search a feasible decision space under one or more objectives
 Decision variables, objective functions, hard constraints, penalties, solver, initialization, robustness, infeasibility, and Pareto selection

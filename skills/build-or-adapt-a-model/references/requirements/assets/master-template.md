@@ -98,7 +98,7 @@ Approval impact
 
 2. Executive Summary
 Biological problem: {{One-paragraph description of the real system and unmet need}}
-Model job: Predictive / ML, mechanistic, generative, optimization, simulation / digital twin, statistical estimation, or a named combination
+Model job: Predictive / ML, mechanistic, optimization, simulation / digital twin, statistical estimation, or a named combination
 Given: {{Information available at the time of use}}
 The model must: {{Observable result or action}}
 So that: {{Decision, experiment, or intervention supported}}
@@ -552,29 +552,7 @@ MRS-MECH-001
 {{Structural, numerical, or experimental criterion}}
 
 15C. Generative Module
-KEEP THIS MODULE IF the model proposes new biological sequences, structures, molecules, constructs, protocols, or other candidate designs. Delete this module otherwise.
-
-Generation target: {{Candidate type}}
-Conditioning information: {{Target, motif, phenotype, geometry, or other condition}}
-Design space: {{Alphabet, length, topology, composition, and permitted operations}}
-Hard constraints: {{Rules that no released candidate may violate}}
-Soft objectives: {{Properties to optimize or rank}}
-Invalid output definition and handling: {{Definition}}
-Novelty requirement: {{Reference corpus, similarity method, and threshold}}
-Diversity requirement: {{Pairwise or cluster-based threshold}}
-Memorization check: {{Method}}
-Scoring and ranking funnel: {{Stages and locked thresholds}}
-Manufacturability or experimental feasibility: {{Rules}}
-Safety and prohibited sequence or structure checks: {{Rules}}
-Number of raw, filtered, selected, and tested candidates: {{Counts}}
-Prospective experimental hit definition: {{Assay and threshold}}
-
-Requirement ID
-Generative requirement
-Acceptance criterion
-MRS-GEN-001
-{{Requirement}}
-{{Constraint, diversity, or experimental criterion}}
+Not supported. This skill does not cover models that design new biological sequences, structures, molecules, or constructs, or that select candidates for synthesis.
 
 15D. Optimization Module
 KEEP THIS MODULE IF the model recommends the best feasible settings, formulation, schedule, allocation, intervention, or design under explicit objectives and constraints. Delete this module otherwise.

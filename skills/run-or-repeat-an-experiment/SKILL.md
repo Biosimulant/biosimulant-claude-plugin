@@ -13,7 +13,7 @@ Before recommending where a Lab workload should run, including when resuming a p
 2. Prepare the plan through the connected service. Show the inputs, settings, compute limits, cost or pending estimate, expiry, and blockers. Follow the server's current approval rules and show its Studio review link when provided. If asked to prepare or wait for approval, stop at the plan. A chat response, plan ID, or hash by itself does not resolve a required Studio approval. A changed or expired plan needs a fresh review.
 3. When authorized to execute, use the exact approved plan and check the resulting run through its terminal outcome. Report the actual completion or failure and link to saved results and files when the server provides them. An inspection request never needs a fresh run.
 
-Example: “Prepare a rerun of my saved Boltz-2 experiment. Show me the inputs, settings, and estimated cost before I approve it.”
+Example: “Prepare a rerun of my saved glycolysis experiment. Show me the inputs, settings, and estimated cost before I approve it.”
 
 For Lab software preparation, read the live environment authoring topic. `runtime.setup` is a runner capability introduced in biosimulant 0.0.44: inline Python or an optional script via an argument list. Check support before starting compute, include setup in the approved revision, retain preparation errors, and keep input-dependent downloads in model execution. Setup remains code execution subject to plugin review.
 

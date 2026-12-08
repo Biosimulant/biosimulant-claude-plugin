@@ -14,9 +14,7 @@ renaming them for this presentation preference.
 1. Read [references/suite-lifecycle.md](references/suite-lifecycle.md) for lifecycle, freeze, acceptance, and change-control rules.
 2. Inspect the project for a biological brief, assay/data specification, existing MRS, validation protocol, relevant code, datasets/manifests, and decision records before asking questions.
 3. Classify the model job. Read only the matching example reference(s):
-   - predictive or ML: [references/examples/predictive-ml.md](references/examples/predictive-ml.md)
    - mechanistic: [references/examples/mechanistic.md](references/examples/mechanistic.md)
-   - generative: [references/examples/generative.md](references/examples/generative.md)
    - optimization: [references/examples/optimization.md](references/examples/optimization.md)
    - simulation or digital twin: [references/examples/digital-twin.md](references/examples/digital-twin.md)
    - statistical estimation: [references/examples/statistical-estimation.md](references/examples/statistical-estimation.md)

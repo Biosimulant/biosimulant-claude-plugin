@@ -16,12 +16,8 @@ Generic MTS Template -  Modeling Technical Specification template
 Completed Paired Examples
 Model and project
 Biosimulant fit decision
-Predictive / ML: CRISPR guide activity
-Adapter fit for frozen inference
 Mechanistic: MAPK/ERK signaling
 Adapter fit through SBML or a custom ODE module
-Generative: protein binder design
-External generation workflow with a defined boundary
 Optimization: CHO media formulation
 Adapter fit for the frozen optimizer
 Simulation / digital twin: CHO fed-batch culture

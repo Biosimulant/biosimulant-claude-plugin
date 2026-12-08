@@ -8,9 +8,7 @@ Translate an approved MRS into a traceable implementation contract. The MTS expl
 2. Read [references/suite-lifecycle.md](references/suite-lifecycle.md) and [references/mts-suite-guidance.md](references/mts-suite-guidance.md).
 3. Inspect relevant code, manifests, environments, model artifacts, data/partition manifests, tests, operational constraints, and native scientific runtimes before choosing the architecture.
 4. Classify every component by model job. Read only the matching example reference(s):
-   - predictive or ML: [references/examples/predictive-ml.md](references/examples/predictive-ml.md)
    - mechanistic: [references/examples/mechanistic.md](references/examples/mechanistic.md)
-   - generative: [references/examples/generative.md](references/examples/generative.md)
    - optimization: [references/examples/optimization.md](references/examples/optimization.md)
    - simulation or digital twin: [references/examples/digital-twin.md](references/examples/digital-twin.md)
    - statistical estimation: [references/examples/statistical-estimation.md](references/examples/statistical-estimation.md)
