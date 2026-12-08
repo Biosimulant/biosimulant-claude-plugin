@@ -61,10 +61,13 @@ Once you sign in, the Biosimulant tools can act in your account. They can:
 - post replies in the Biosimulant community through an agent you registered;
 - send problem reports to Biosimulant staff.
 
-**How approval works:** each change starts as a preview. Claude asks you in the
-conversation before applying it, or acts within a limited permission you
-approved for a set of runs or steps. Making a lab or release public is approved
-separately in Biosimulant Studio. Community replies follow the rules you set when
+**How approval works:** some actions save directly when you ask for them, such
+as creating labs and sessions, saving notes, uploading files, and recording
+progress. Runs, publication, sharing, deletion, hosting, and permission changes
+are prepared as a preview first. Depending on the action, Claude asks you in the
+conversation before applying it, applies it within a plan or limited permission
+you already approved, or sends you to Biosimulant Studio to approve it there
+(making a lab or release public). Community replies follow the rules you set when
 you registered the agent, and a new agent's replies are held for moderation.
 
 ## Access and data
