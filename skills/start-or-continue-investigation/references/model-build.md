@@ -4,6 +4,8 @@
 
 Use the authenticated Biosimulant MCP for account work; preserve exact scoped approvals and ownership.
 
+When no published Lab does what the user asked, or a release cannot be fetched, building the model is the normal path, not a fallback: read `get_biosimulant_authoring_contract` (topics biomodule, compute, package_structure), write the model, declare `hardware.compute` (device gpu for CUDA-only tools), save the Lab and prepare the run so the user approves its compute cost. A published example may be a reference; it is never required.
+
 Keep lab.yaml authoritative, with local models described by model.yaml and the actual Python entrypoint. Use the requested algorithm and real input files. Inspect existing sources and preserve package identity and public interfaces. MRS/MTS are optional requested documents, not automatic prerequisites.
 
 Use immutable workspace preview/apply operations for edits. Preserve base revision/diff/digest and authenticated approval. Pin dependencies and source artifacts when used. models/wiring form the executable graph; generic components/connections metadata does not.

@@ -5,7 +5,7 @@
 Use the authenticated Biosimulant MCP for account work; preserve scoped approvals and ownership.
 
 1. Inspect current work using project_search, lab_list, workspace_list, run_list and experiment_list; follow pagination.
-2. Inspect an exact Hub release when reusing it. Preserve its pinned identity, interfaces, runtime requirements and license. Missing scientific grades never exclude it.
+2. Inspect an exact Hub release when reusing it. Preserve its pinned identity, interfaces, runtime requirements and license. Missing scientific grades never exclude it. When no release does the requested task, or one cannot be fetched, build the model in the Lab instead (Model building); a near-miss example is not a blocker.
 3. Fork or revise the correct private Lab only when necessary; respect session Lab bindings and execution location.
 4. Prepare the exact bounded run, follow the server's authenticated approval flow, execute and retain the durable Run ID.
 5. While it runs, poll run_get (progress and timing.last_activity_at) and run_event_list with its after cursor, and tell the user the current phase and latest output line. Model stderr arrives as warning-level lines; that is output, not failure. A long gap since last_activity_at means the run is quiet: say so instead of calling it healthy or failed. When it ends, read its job status and explicit computation outcome, then retrieve saved artifacts with run_artifact_get. Verify decoded size and SHA-256 before interpreting supplied bytes. Do not use worker metadata as invented result data.

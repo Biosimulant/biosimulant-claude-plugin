@@ -10,10 +10,17 @@ empty account. Refresh the connector after its server release.
 
 - Existing Biosimulant file: find it with `file_list`, then read its exact
   identity with `file_get`. Check the account/team and upload status.
-- Public source URL: use `file_import_url` with the direct HTTPS download URL and
-  source filename. Supply a known source checksum when available. It imports up
-  to 64 MiB, validates redirects, rejects private hosts and HTML pages, and retains
-  source/checksum provenance. A paper's landing page is not its data file.
+- Public source URL: prefer `file_import_start` with the direct HTTPS download URL,
+  a stable idempotency key and a known SHA-256 when available. It returns promptly;
+  poll `file_import_get` with a pause. Imports stream to private storage up to the
+  live account file limit (normally 2 GiB) and continue independently of a chat turn.
+  Record the import ID so another turn can recover progress. Use `file_import_cancel`
+  to stop an import; use `file_import_retry` only after a retryable failure.
+  Completed imports return a verified `stored_file` reference. Pass that reference
+  as a declared compute input; keep large dataset bytes out of code checkpoints.
+  Downloads revalidate public HTTPS targets and redirects and retain sanitized
+  source/checksum provenance. `file_import_url` remains available for synchronous
+  imports up to 64 MiB. A paper's landing page is not its data file.
 - Original bytes accessible to this host: use `file_upload_start` with filename,
   exact size, SHA-256 and a stable idempotency key. Send chunks of at most 65536
   original bytes, base64 encoded, using `file_upload_chunk` at `received_bytes`.

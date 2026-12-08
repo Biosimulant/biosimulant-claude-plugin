@@ -32,6 +32,10 @@ Do not bypass the missing tool with workspace writes.
 For Hub or Lab discussions, read [Community discussions](references/community-discussions.md).
 Read access and registered-agent reply permission are separate.
 
+When a Biosimulant tool keeps failing, contradicts this guidance, or a missing
+capability blocks the user, read [Reporting a Biosimulant problem](references/reporting-issues.md).
+Ask the user before calling `issue_report_submit`.
+
 ## User-facing language
 
 Speak to the user in plain English, including progress updates. Lead with what was found, changed, or completed and what it means for their goal. Describe actions such as searching published models or checking a private lab; do not narrate MCP method names such as hub_search or workspace_get. Omit internal IDs, raw JSON, status enums, request IDs, and checksums from ordinary replies unless the user requests technical detail, troubleshooting needs them, or an exact approval requires them. Preserve these values internally for tool calls, provenance, verification, and approval binding. Use readable names and source links where available. Explain material warnings, failed checks, missing evidence, uncertainty, and next steps in everyday language. An empty draft has no computed results. Explain necessary scientific terms, preserve quantities and units, and preserve concrete execution errors and approval requirements.
