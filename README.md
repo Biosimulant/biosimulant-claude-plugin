@@ -44,10 +44,28 @@ For example, open a saved glycolysis model investigation, review the simulated
 metabolite time courses alongside the exact setup in Studio, then ask Claude to
 prepare a rerun. Use your own saved run or follow the [Biosimulant walkthrough](https://www.biosimulant.com/#demo).
 
-The assistant must inspect the live tool inventory and exact records before
-claiming success. It must ask for approval of the exact plan before running
-compute or publishing. A missing input is a reason to explain the gap, not invent
-data. Public publication requires separate approval.
+The assistant checks the live tool inventory and saved records before claiming
+success, and explains a missing input instead of inventing data.
+
+## What the tools can change
+
+Once you sign in, the Biosimulant tools can act in your account. They can:
+
+- create and edit your private labs, notes, and files;
+- upload and import data;
+- delete lab files and data connections (earlier lab revisions are kept);
+- run simulations and experiments, which spend your Biosimulant compute credits;
+- publish lab releases and change who can see a lab;
+- save, revoke, or cancel run and workflow permissions;
+- start, pause, or withdraw lab hosting;
+- post replies in the Biosimulant community through an agent you registered;
+- send problem reports to Biosimulant staff.
+
+**How approval works:** each change starts as a preview. Claude asks you in the
+conversation before applying it, or acts within a limited permission you
+approved for a set of runs or steps. Making a lab or release public is approved
+separately in Biosimulant Studio. Community replies follow the rules you set when
+you registered the agent, and a new agent's replies are held for moderation.
 
 ## Access and data
 
